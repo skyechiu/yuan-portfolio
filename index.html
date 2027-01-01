@@ -473,6 +473,7 @@ html[data-view="home"] .menu-btn{background:transparent;color:#fff;border-color:
 /* stats: four equal columns on the content grid */
 .h3-stats{list-style:none;margin:14px 0 0;padding:10px 0 12px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--gap);border-top:1px solid rgba(255,255,255,.14)}
 .h3-stats li{font-size:var(--f-14);color:rgba(255,255,255,.8);white-space:nowrap;min-width:0}
+.h3-stat-pre{margin-right:2px}
 .h3-stat-n{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--gold);font-variant-numeric:tabular-nums;margin-right:6px;letter-spacing:-.01em}
 
 /* ---------- map ---------- */
@@ -564,7 +565,7 @@ html[data-view="home"] .menu-btn{background:transparent;color:#fff;border-color:
 .small .m-link{background:#fff;color:var(--ink-deep);box-shadow:inset 0 0 0 1px #E7E1D6}
 .m-photo{display:block;flex:1 1 auto;min-height:0;overflow:hidden}
 .small .m-img{display:block;width:100%;height:100%;object-fit:cover}
-.m-members .m-img{object-position:50% 70%}
+.m-members .m-img{object-position:50% 45%}
 .m-body{display:flex;flex-direction:column;gap:1px;padding:7px 12px 9px;flex:none}
 .small .m-title{text-wrap:balance}
 .small .m-fact{padding-right:0}
@@ -593,6 +594,7 @@ html[data-view="home"] .menu-btn{background:transparent;color:#fff;border-color:
 .story-row.is-flip .story-media{grid-column:7 / span 6;grid-row:1}
 .story-row.is-flip .story-copy{grid-column:1 / span 5;grid-row:1}
 .story-media img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:12px}
+.story-cap{margin-top:var(--s-2);font-size:var(--f-13);line-height:1.4;color:#4B5A64}
 .story-title{font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.2;color:var(--ink-deep);text-wrap:balance}
 .story-text{margin-top:var(--s-3);font-size:var(--f-16);line-height:1.6;color:#3F4E58}
 .story-link{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:var(--s-2);font-size:var(--f-14);font-weight:500;color:var(--ink-deep);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px;border-radius:4px}
@@ -664,7 +666,8 @@ html[data-view="home"] .menu-btn{background:transparent;color:#fff;border-color:
   .china-menu a:hover,.china-menu a:focus-visible{background:#F3EFE7;outline:none}
   .h3-stats{grid-template-columns:1fr 1fr;row-gap:4px;margin-top:var(--s-3);padding:8px 0 10px}
   .h3-stat-n{font-size:20px}
-  .h3-stats li{white-space:normal;line-height:1.35}
+  .h3-stats{display:flex;flex-wrap:wrap;column-gap:20px}
+  .h3-stats li{white-space:nowrap}
   .h3-projects{padding-top:var(--s-3)}
   .h3-mosaic{grid-template-columns:1fr;grid-template-rows:none;height:auto}
   .h3-mosaic .m-item{grid-column:1;grid-row:auto}
@@ -743,7 +746,8 @@ html.has-band .site-footer{background:var(--warm)}
 .band-photo img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
 .band-photo figcaption{margin-top:var(--s-2);color:rgba(255,255,255,.8);font-size:var(--f-13);line-height:1.4}
 .band-photo figcaption b{color:#fff;font-weight:600;margin-right:6px}
-.band-photo figcaption b,.band-photo figcaption span{display:inline}
+.band-photo figcaption b,.band-photo figcaption span{display:block}
+.band-photo figcaption b{margin:0 0 2px}
 .band-photo figcaption span{color:rgba(255,255,255,.78)}
 .has-band .alum-head{grid-template-columns:minmax(0,760px)}
 .band-photo .shot-btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
@@ -808,7 +812,7 @@ html.has-band .site-footer{background:var(--warm)}
 </div></div>
 </div>
 </div>
-<div class="container"><ul class="h3-stats" aria-label="At a glance"><li><span class="h3-stat-n">10</span> <span class="h3-stat-l">years</span></li><li><span class="h3-stat-n">Around 40</span> <span class="h3-stat-l">campus fairs a year</span></li><li><span class="h3-stat-n">100+</span> <span class="h3-stat-l">events</span></li><li><span class="h3-stat-n">4</span> <span class="h3-stat-l">countries</span></li></ul></div>
+<div class="container"><ul class="h3-stats" aria-label="At a glance"><li><span class="h3-stat-n">10</span> <span class="h3-stat-l">years</span></li><li><span class="h3-stat-l h3-stat-pre">Around</span> <span class="h3-stat-n">40</span> <span class="h3-stat-l">campus fairs a year</span></li><li><span class="h3-stat-n">100+</span> <span class="h3-stat-l">events</span></li><li><span class="h3-stat-n">4</span> <span class="h3-stat-l">countries</span></li></ul></div>
 </div>
 <section class="h3-projects" aria-labelledby="projects">
 <div class="container">
@@ -816,7 +820,7 @@ html.has-band .site-footer{background:var(--warm)}
 <ul class="h3-mosaic"><li class="m-item m-alumni big"><a class="m-link" href="#alumni-engagement"><img class="m-img" src="images/home-alumni.webp" width="520" height="500" alt="" fetchpriority="high" decoding="async"><span class="m-cap"><span class="m-title">On stage for alumni in Shanghai</span><span class="m-fact">Invited co-host, Dominican University of California alumni gala, 2024</span></span><span class="m-arrow" aria-hidden="true">→</span></a></li>
 <li class="m-item m-valley big"><a class="m-link" href="#silicon-valley"><img class="m-img" src="images/home-google.webp" width="600" height="690" alt="" loading="lazy" decoding="async"><span class="m-cap"><span class="m-title">Inside Silicon Valley</span><span class="m-fact">Six visits and a roundtable with Stanford, Oxford and Columbia alumni</span></span><span class="m-arrow" aria-hidden="true">→</span></a></li>
 <li class="m-item m-grad"><a class="m-link" href="#graduate-employability"><span class="m-big">200,000+</span><span class="m-fact">Graduates reached across 16 cities</span><span class="m-arrow" aria-hidden="true">→</span></a></li>
-<li class="m-item m-members small"><a class="m-link" href="#member-engagement"><span class="m-photo"><img class="m-img" src="images/home-members-visit.webp" width="640" height="245" alt="" loading="lazy" decoding="async"></span><span class="m-body"><span class="m-title">A member network from day one</span><span class="m-fact">Founding Deputy Secretary-General</span></span><span class="m-arrow" aria-hidden="true">→</span></a></li>
+<li class="m-item m-members small"><a class="m-link" href="#member-engagement"><span class="m-photo"><img class="m-img" src="images/home-members-board.webp" width="640" height="480" alt="" loading="lazy" decoding="async"></span><span class="m-body"><span class="m-title">A member network from day one</span><span class="m-fact">Founding Deputy Secretary-General</span></span><span class="m-arrow" aria-hidden="true">→</span></a></li>
 <li class="m-item m-training small"><a class="m-link" href="#executive-training"><span class="m-photo"><img class="m-img" src="images/home-germany-1.webp" width="640" height="480" alt="" loading="lazy" decoding="async"></span><span class="m-body"><span class="m-title">New partners in Germany and Japan</span><span class="m-fact">A partner network built from scratch</span></span><span class="m-arrow" aria-hidden="true">→</span></a></li>
 <li class="m-item m-comp small"><a class="m-link" href="#innovation-programme"><span class="m-photo"><img class="m-img" src="images/home-competition-2.webp" width="640" height="480" alt="" loading="lazy" decoding="async"></span><span class="m-body"><span class="m-title">Around 200 entries a year</span><span class="m-fact">Four editions of a city-wide competition</span></span><span class="m-arrow" aria-hidden="true">→</span></a></li></ul>
 </div>
@@ -831,15 +835,15 @@ html.has-band .site-footer{background:var(--warm)}
 <div class="container">
 <h2 id="exp-h" class="h3-section-title">Relevant experience</h2>
 <article class="story-row is-flip">
-<div class="story-media"><img src="images/band-valley.webp" sizes="(max-width: 720px) 100vw, 560px" width="1280" height="560" alt="The delegation and guests seated in a circle for the roundtable discussion." loading="lazy" decoding="async"></div>
-<div class="story-copy"><h3 class="story-title">Stanford, Oxford and Columbia at one table</h3><p class="story-text">I brought MBA alumni together with Wall Street investors and a former OpenAI researcher to discuss commercial partnerships with a Fortune Global 500 client.</p><a class="story-link" href="#silicon-valley">See the Silicon Valley programme <span aria-hidden="true">→</span></a></div>
+<div class="story-media"><img src="images/valley-plugplay-lunch-960.webp" srcset="images/valley-plugplay-lunch-960.webp 960w, images/valley-plugplay-lunch.webp 1300w" sizes="(max-width: 720px) 100vw, 560px" width="1300" height="975" alt="I joined the client delegation for lunch at Plug and Play in Silicon Valley." loading="lazy" decoding="async" style="object-position:50% 20%"><p class="story-cap">The delegation at Plug and Play, Silicon Valley.</p></div>
+<div class="story-copy"><h3 class="story-title">Stanford, Oxford and Columbia in one room</h3><p class="story-text">I brought MBA alumni together with Wall Street investors and a former OpenAI researcher to discuss commercial partnerships with a Fortune Global 500 client.</p><a class="story-link" href="#silicon-valley">See the Silicon Valley programme <span aria-hidden="true">→</span></a></div>
 </article>
 <article class="story-row">
 <div class="story-media"><img src="images/members-0-960.webp" srcset="images/members-0-960.webp 960w, images/members-0.webp 1280w" sizes="(max-width: 720px) 100vw, 560px" width="1280" height="853" alt="The full hall at the founding meeting of the member network." loading="lazy" decoding="async"></div>
 <div class="story-copy"><h3 class="story-title">A member network from day one</h3><p class="story-text">I hosted the founding meeting, recruited members and used their feedback to shape visits, briefings and forums.</p><a class="story-link" href="#member-engagement">See the member network <span aria-hidden="true">→</span></a></div>
 </article>
 <article class="story-row is-flip">
-<div class="story-media"><img src="images/competition-1-960.webp" srcset="images/competition-1-960.webp 960w, images/competition-1.webp 1280w" sizes="(max-width: 720px) 100vw, 560px" width="1280" height="960" alt="A Hefei College roadshow for graduate entrepreneurship funding in 2020." loading="lazy" decoding="async"></div>
+<div class="story-media"><img src="images/competition-1-960.webp" srcset="images/competition-1-960.webp 960w, images/competition-1.webp 1280w" sizes="(max-width: 720px) 100vw, 560px" width="1280" height="960" alt="A Hefei College roadshow for graduate entrepreneurship funding in 2020." loading="lazy" decoding="async"><p class="story-cap">A related university roadshow in Hefei, 2020.</p></div>
 <div class="story-copy"><h3 class="story-title">Four editions. Around 200 entries a year.</h3><p class="story-text">I led a team of 12–15 and coordinated eight government bodies and five universities.</p><a class="story-link" href="#innovation-programme">See the competition <span aria-hidden="true">→</span></a></div>
 </article>
 </div>
@@ -1056,10 +1060,9 @@ html.has-band .site-footer{background:var(--warm)}
 <h1>A Silicon Valley programme for an automotive company</h1>
 <p class="page-meta">Independent consultant · United States</p>
 </div><figure class="shot band-photo">
-<button class="shot-btn" type="button" data-full="images/valley-0.webp" data-w="1280" data-h="960" aria-label="Enlarge Roundtable discussion"><img src="images/band-valley.webp" width="1280" height="560" alt="The delegation and guests seated in a circle for the roundtable discussion." fetchpriority="high" decoding="async"></button>
-<figcaption><b>Roundtable discussion</b><span>The delegation explored potential partnerships with a former OpenAI researcher, Wall Street investors and MBA alumni.</span></figcaption>
-</figure>
-</div></div>
+<button class="shot-btn" type="button" data-full="images/valley-2.webp" data-w="862" data-h="1150" aria-label="Enlarge photograph: Visit to Google"><img src="images/band-google.webp" width="800" height="500" alt="Google’s Silicon Valley campus, where the delegation met senior technical staff." fetchpriority="high" decoding="async"></button>
+<figcaption><b>Visit to Google</b><span>The delegation met senior technical staff at Google’s Silicon Valley campus.</span></figcaption>
+</figure></div></div>
 <div class="container page">
 <header class="page-head">
 <ul class="key-facts"><li>Fortune Global 500 client</li><li>Six visits arranged</li><li>Alumni from Stanford, Oxford and Columbia</li></ul>
@@ -1068,7 +1071,11 @@ html.has-band .site-footer{background:var(--warm)}
 <div class="story"><h2 class="label">Context</h2>
 <p class="lead">A Chinese automotive company in the Fortune Global 500 planned to attend CES as it explored the North American market. Its team was looking for new approaches to technical challenges in intelligent mobility.</p>
 <dl class="facts"><div><dt>My role</dt><dd>I saw an opportunity to extend the visit beyond CES. Through discussions with the client, I uncovered a need for local partners and pitched a tailored programme. I approached potential hosts and built a network of contacts in Silicon Valley. As the sole consultant, I signed the contract, led delivery, submitted the final report and secured client sign-off.</dd></div><div><dt>Who was involved</dt><dd>The client delegation, technology companies, investment bankers, incubators including Plug and Play, international MBA alumni, a former OpenAI researcher and Wall Street investors.</dd></div><div><dt>What we did</dt><dd>Over six months, I assessed more than ten potential hosts and arranged six visits to technology companies and incubators. I also convened a roundtable on commercial partnerships with distinguished MBA alumni from Stanford, Oxford and Columbia, a former OpenAI researcher and Wall Street investors.</dd></div><div><dt>Outcome</dt><dd>The delegation met six selected hosts and explored possible areas of collaboration in person.</dd></div></dl></div>
-<div class="gallery"><div class="gallery-row is-single" style="--cols:1fr"><figure class="shot">
+<div class="gallery"><div class="gallery-row" style="--cols:1.33333fr 1.33333fr"><figure class="shot">
+<button class="shot-btn" type="button" data-full="images/valley-0.webp" data-w="1280" data-h="960" aria-label="Enlarge Roundtable discussion"><img src="images/valley-0-960.webp" srcset="images/valley-0-960.webp 960w, images/valley-0.webp 1280w" sizes="(max-width: 720px) 100vw, 50vw" width="1280" height="960" alt="The delegation and guests seated in a circle for the roundtable discussion." loading="lazy" decoding="async"></button>
+<figcaption><b>Roundtable discussion</b><span>The delegation explored potential partnerships with a former OpenAI researcher, Wall Street investors and MBA alumni.</span></figcaption>
+</figure>
+<figure class="shot">
 <button class="shot-btn" type="button" data-full="images/valley-3.webp" data-w="1280" data-h="960" aria-label="Enlarge Business school networks"><img src="images/valley-3-960.webp" srcset="images/valley-3-960.webp 960w, images/valley-3.webp 1280w" sizes="(max-width: 720px) 100vw, 50vw" width="1280" height="960" alt="An MBA network display encountered during the visit." loading="lazy" decoding="async"></button>
 <figcaption><b>Global MBA Network</b><span>I drew on my global MBA network to bring Stanford, Oxford and Columbia alumni into the discussion on business partnerships.</span></figcaption>
 </figure></div>
@@ -1092,10 +1099,7 @@ html.has-band .site-footer{background:var(--warm)}
 <button class="shot-btn" type="button" data-full="images/valley-1.webp" data-w="862" data-h="1150" aria-label="Enlarge photograph: Visit to OPPO’s US research centre"><img src="images/valley-1.webp" width="862" height="1150" alt="Entrance sign for OPPO’s US research centre." loading="lazy" decoding="async"></button>
 <figcaption><b>Visit to OPPO’s US research centre</b><span>The US research centre was one stop on the programme.</span></figcaption>
 </figure>
-<figure class="shot">
-<button class="shot-btn" type="button" data-full="images/valley-2.webp" data-w="862" data-h="1150" aria-label="Enlarge photograph: Visit to Google"><img src="images/valley-2.webp" width="862" height="1150" alt="Google’s Silicon Valley campus, where the delegation met senior technical staff." loading="lazy" decoding="async"></button>
-<figcaption><b>Visit to Google</b><span>The delegation met senior technical staff at Google’s Silicon Valley campus.</span></figcaption>
-</figure></div></div>
+</div></div>
 <nav class="pager" aria-label="More projects">
 <a class="pager-link" href="#executive-training" rel="prev"><span class="pager-dir">← Previous project</span><span class="pager-title">Executive training in Germany and Japan</span></a>
 <a class="pager-link pager-next" href="#innovation-programme" rel="next"><span class="pager-dir">Next project →</span><span class="pager-title">City-wide entrepreneurship competition</span></a>
@@ -1178,9 +1182,9 @@ html.has-band .site-footer{background:var(--warm)}
 </section>
 </div>
 </section>
-<section class="view" data-route="contact" data-title="Contact" hidden>
+<section class="view has-band" data-route="contact" data-title="Contact" hidden>
+<div class="inner-band"><div class="container band-grid"><div class="band-copy"><h1>Contact Yuan</h1></div></div></div>
 <div class="container page">
-<header class="page-head"><h1>Contact Yuan</h1></header>
 <div class="contact-card">
 
 <div class="contact-row">
