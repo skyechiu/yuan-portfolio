@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yuan Xu | International alumni and member engagement</title>
-<meta name="description" content="Since 2014, I have connected universities, graduates and employers, with programmes in China, the US, Germany and Japan.">
+<meta name="description" content="Around ten years of experience connecting universities, graduates and employers, with programmes in China, the US, Germany and Japan.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Yuan Xu | International alumni and member engagement">
-<meta property="og:description" content="Since 2014, I have connected universities, graduates and employers, with programmes in China, the US, Germany and Japan.">
+<meta property="og:description" content="Around ten years of experience connecting universities, graduates and employers, with programmes in China, the US, Germany and Japan.">
 <meta property="og:url" content="https://skyechiu.github.io/yuan-portfolio/">
 <meta property="og:image" content="https://skyechiu.github.io/yuan-portfolio/images/share.jpg">
 <meta property="og:image:width" content="1200">
@@ -348,7 +348,7 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
 .tile-media{display:block;aspect-ratio:16 / 10;overflow:hidden;background:var(--bg-subtle);border-bottom:1px solid var(--line)}
 .tile-media img{width:100%;height:100%;object-fit:cover;transition:transform 200ms var(--ease)}
 .tile:hover .tile-media img{transform:scale(var(--zoom))}
-.tile-body{display:flex;flex-direction:column;gap:var(--s-1);padding:var(--s-3)}
+.tile-body{display:flex;flex-direction:column;gap:var(--s-1);padding:var(--s-3) var(--s-2)}
 .tile-title{font-size:var(--f-14);line-height:1.3;font-weight:600;color:var(--ink);min-height:calc(2 * 1.3em)}
 .tile-fact{font-size:var(--f-13);line-height:1.45;color:var(--ink-2);min-height:calc(2 * 1.45em)}
 .caps{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);row-gap:var(--s-4);padding-block:var(--s-7);border-bottom:1px solid var(--line)}
@@ -431,6 +431,10 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
   .page h1{font-size:var(--f-26);line-height:1.2}
   .alum-facts{grid-template-columns:1fr;row-gap:var(--s-2)}
 }
+/* ---- round 4: key facts strip on a project first screen ---- */
+.key-facts{margin-top:var(--s-5);padding:var(--s-3) 0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--s-6);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.key-facts li{font-size:var(--f-16);line-height:1.4;font-weight:600;color:var(--ink)}
+@media (max-width:720px){.key-facts{grid-template-columns:1fr;row-gap:var(--s-2)}}
 
 </style>
 </head>
@@ -453,21 +457,21 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
 <div class="intro">
 <h1 class="intro-title">International alumni and member engagement</h1>
 <img class="intro-photo" src="images/portrait.webp" width="300" height="360" alt="Yuan Xu" fetchpriority="high" decoding="async">
-<p class="intro-text">Since 2014, I have connected universities, graduates and employers, with programmes in China, the US, Germany and Japan.</p>
+<p class="intro-text">Around ten years of experience connecting universities, graduates and employers, with programmes in China, the US, Germany and Japan.</p>
 <p class="intro-edu">MSc Management and Artificial Intelligence, University of Southampton · MBA, Dominican University of California</p>
 <div class="intro-actions">
 <a class="btn btn-primary" href="#alumni-engagement">View alumni work</a>
 <a class="btn btn-secondary" href="#about">Career and education</a>
 </div>
 </div>
-<ul class="metrics" aria-label="At a glance"><li class="metric"><span class="metric-value">≈10</span><span class="metric-label">Years of experience</span></li><li class="metric"><span class="metric-value">≈40</span><span class="metric-label">Campus fairs a year</span></li><li class="metric"><span class="metric-value">100+</span><span class="metric-label">Events for government hosts</span></li><li class="metric"><span class="metric-value">4</span><span class="metric-label">Countries</span></li></ul>
+<ul class="metrics" aria-label="At a glance"><li class="metric"><span class="metric-value">≈10</span><span class="metric-label">Years of experience</span></li><li class="metric"><span class="metric-value">200,000+</span><span class="metric-label">Graduates reached through campus fairs</span></li><li class="metric"><span class="metric-value">100+</span><span class="metric-label">Briefings, training sessions and events</span></li><li class="metric"><span class="metric-value">4</span><span class="metric-label">Countries</span></li></ul>
 </div>
 <section class="projects-band" aria-labelledby="projects">
 <div class="container">
 <h2 id="projects" class="sr-only" tabindex="-1">Selected projects</h2>
 <ul class="tiles"><li><a class="tile" href="#alumni-engagement">
 <span class="tile-media"><img src="images/alumni-0-tile.webp" width="640" height="427" alt="" loading="lazy" decoding="async"></span>
-<span class="tile-body"><span class="tile-title">Alumni gala</span><span class="tile-fact">Co-host, 2024</span></span>
+<span class="tile-body"><span class="tile-title">Alumni gala, Shanghai</span><span class="tile-fact">Invited co-host, 2024</span></span>
 </a></li>
 <li><a class="tile" href="#member-engagement">
 <span class="tile-media"><img src="images/members-0-tile.webp" width="640" height="427" alt="" loading="lazy" decoding="async"></span>
@@ -475,26 +479,26 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
 </a></li>
 <li><a class="tile" href="#graduate-employability">
 <span class="tile-media"><img src="images/campaigns-card-tile.webp" width="640" height="398" alt="" loading="lazy" decoding="async"></span>
-<span class="tile-body"><span class="tile-title">Graduate recruitment</span><span class="tile-fact">Campus fairs across 16 cities</span></span>
+<span class="tile-body"><span class="tile-title">Graduate recruitment</span><span class="tile-fact">200,000+ graduates, 16 cities</span></span>
 </a></li>
 <li><a class="tile" href="#executive-training">
 <span class="tile-media"><img src="images/germany-0-tile.webp" width="640" height="427" alt="" loading="lazy" decoding="async"></span>
-<span class="tile-body"><span class="tile-title">Executive training</span><span class="tile-fact">Germany and Japan</span></span>
+<span class="tile-body"><span class="tile-title">Executive training</span><span class="tile-fact">Universities and industry in Germany and Japan</span></span>
 </a></li>
 <li><a class="tile" href="#silicon-valley">
 <span class="tile-media"><img src="images/valley-2-tile.webp" width="640" height="854" alt="" loading="lazy" decoding="async"></span>
-<span class="tile-body"><span class="tile-title">Silicon Valley programme</span><span class="tile-fact">Six visits arranged</span></span>
+<span class="tile-body"><span class="tile-title">Silicon Valley programme</span><span class="tile-fact">Fortune Global 500 client, six visits</span></span>
 </a></li>
 <li><a class="tile" href="#innovation-programme">
 <span class="tile-media"><img src="images/competition-1-tile.webp" width="640" height="480" alt="" loading="lazy" decoding="async"></span>
-<span class="tile-body"><span class="tile-title">Entrepreneurship competition</span><span class="tile-fact">Four editions led</span></span>
+<span class="tile-body"><span class="tile-title">Entrepreneurship competition</span><span class="tile-fact">Four editions, around 200 entries a year</span></span>
 </a></li></ul>
 </div>
 </section>
 <div class="container">
 <section class="experience" aria-labelledby="exp-h">
 <h2 id="exp-h" class="home-title">Relevant experience</h2>
-<ul class="exp-list"><li class="exp-item"><h3 class="exp-title">Alumni events</h3><p class="exp-text">Co-hosted Dominican University of California’s 2024 alumni gala and helped coordinate speakers and sponsor contributions.</p><a class="exp-link" href="#alumni-engagement">See project<span class="sr-only">: Alumni events</span></a></li><li class="exp-item"><h3 class="exp-title">Member recruitment and retention</h3><p class="exp-text">Recruited members and stayed in touch with existing ones as a branch’s founding Deputy Secretary-General.</p><a class="exp-link" href="#member-engagement">See project<span class="sr-only">: Member recruitment and retention</span></a></li><li class="exp-item"><h3 class="exp-title">Listening to members</h3><p class="exp-text">Used member surveys and regular conversations to shape the programme of events.</p><a class="exp-link" href="#member-engagement">See project<span class="sr-only">: Listening to members</span></a></li><li class="exp-item"><h3 class="exp-title">Contact records</h3><p class="exp-text">Used CRM records to track contacts and briefed stakeholders at project milestones.</p><a class="exp-link" href="#about">See career and education<span class="sr-only">: Contact records</span></a></li><li class="exp-item"><h3 class="exp-title">International alumni networks</h3><p class="exp-text">Brought MBA alumni into a Silicon Valley roundtable on commercial partnerships.</p><a class="exp-link" href="#silicon-valley">See project<span class="sr-only">: International alumni networks</span></a></li><li class="exp-item"><h3 class="exp-title">Large-scale delivery</h3><p class="exp-text">Led four editions of a city-wide competition, working with eight government bodies and university hosts.</p><a class="exp-link" href="#innovation-programme">See project<span class="sr-only">: Large-scale delivery</span></a></li></ul>
+<ul class="exp-list"><li class="exp-item"><h3 class="exp-title">International alumni networks</h3><p class="exp-text">Brought MBA alumni from Stanford, Oxford and Columbia into a Silicon Valley roundtable on commercial partnerships.</p><a class="exp-link" href="#silicon-valley">See project<span class="sr-only">: International alumni networks</span></a></li><li class="exp-item"><h3 class="exp-title">Alumni events</h3><p class="exp-text">Co-hosted Dominican University of California’s 2024 alumni gala in Shanghai and helped coordinate speakers and sponsor contributions.</p><a class="exp-link" href="#alumni-engagement">See project<span class="sr-only">: Alumni events</span></a></li><li class="exp-item"><h3 class="exp-title">Member recruitment and retention</h3><p class="exp-text">Recruited members and stayed in touch with existing ones as a branch’s founding Deputy Secretary-General.</p><a class="exp-link" href="#member-engagement">See project<span class="sr-only">: Member recruitment and retention</span></a></li><li class="exp-item"><h3 class="exp-title">Listening to members</h3><p class="exp-text">Used member surveys and regular conversations to shape the programme of events.</p><a class="exp-link" href="#member-engagement">See project<span class="sr-only">: Listening to members</span></a></li><li class="exp-item"><h3 class="exp-title">Contact records</h3><p class="exp-text">Used CRM records to track contacts and briefed stakeholders at project milestones.</p><a class="exp-link" href="#about">See career and education<span class="sr-only">: Contact records</span></a></li><li class="exp-item"><h3 class="exp-title">Large-scale delivery</h3><p class="exp-text">Led four editions of a city-wide competition with around 200 entries a year, working with eight government bodies and five universities.</p><a class="exp-link" href="#innovation-programme">See project<span class="sr-only">: Large-scale delivery</span></a></li></ul>
 </section>
 <section class="band-contact" aria-label="Contact">
 <div class="contact-card">
@@ -519,7 +523,7 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
 <p class="eyebrow">Project 01 / 06</p>
 <h1>Alumni engagement in China</h1>
 <p class="page-meta">Dominican University of California · China alumni programme</p>
-<dl class="alum-facts"><div><dt>When</dt><dd>2024</dd></div><div><dt>My role</dt><dd>Invited co-host of the alumni gala</dd></div></dl>
+<dl class="alum-facts"><div><dt>When and where</dt><dd>2024 · Shanghai</dd></div><div><dt>My role</dt><dd>Invited co-host of the alumni gala</dd></div></dl>
 <h2 class="alum-did-title">What I did</h2>
 <ul class="alum-did"><li>Introduced speakers and kept the gala on schedule alongside my fellow hosts.</li><li>Suggested themes, encouraged fellow alumni to attend and helped coordinate speakers and sponsor contributions.</li><li>Stayed active in the alumni group after the event, sharing contacts and opportunities.</li></ul>
 </div>
@@ -557,10 +561,11 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
 <h1>Building a professional membership network</h1>
 <p class="page-meta">Western Returned Scholars Association · Hefei · Founding Deputy Secretary-General</p>
 
+
 </header>
 <div class="story"><h2 class="label">Context</h2>
 <p class="lead">The Western Returned Scholars Association’s branch in Hefei’s Economic and Technological Development Zone welcomes people who studied or worked abroad. Members include professionals and entrepreneurs across industries in China, as well as a smaller group of recent graduates returning from overseas. The branch offers an inclusive community where members can share contacts and help each other develop their careers and businesses.</p>
-<dl class="facts"><div><dt>My role</dt><dd>As the branch’s first Deputy Secretary-General, I hosted the founding meeting, recruited members, stayed in touch with existing ones and built relationships with companies, research institutes and incubators. I used member surveys and regular conversations to shape our programme.</dd></div><div><dt>Who was involved</dt><dd>Returning professionals, entrepreneurs, recent graduates, member companies, researchers, universities, incubators, government representatives and other branches of the association.</dd></div><div><dt>What we did</dt><dd>We ran entrepreneurship forums, policy briefings, company visits and research exchanges. We used surveys to choose topics and kept in touch through member groups, email and phone.</dd></div><div><dt>Outcome</dt><dd>Recent graduates could build a professional network in China. Founders could discuss technical questions with researchers, meet potential partners and find incubation support.</dd></div></dl></div>
+<dl class="facts"><div><dt>My role</dt><dd>As the branch’s first Deputy Secretary-General, I hosted the founding meeting, recruited members, stayed in touch with existing ones and built relationships with companies, research institutes and incubators. I used member surveys and regular conversations to shape our programme.</dd></div><div><dt>Who was involved</dt><dd>Returning professionals, entrepreneurs, recent graduates, member companies, researchers, universities, incubators, government representatives and other branches of the association.</dd></div><div><dt>What we did</dt><dd>I organised company visits, policy briefings and entrepreneurship forums. I arranged visits to the Hefei Intelligent Robot Institute, a pharmaceutical and healthcare research institute and a business incubator at Zhong’an Chuanggu Science Park. I recommended members for innovation and entrepreneurship competitions and coached them on presenting their ventures.</dd></div><div><dt>Outcome</dt><dd>Recent graduates could build a professional network in China. Founders could discuss technical questions with researchers, meet potential partners and find incubation support. Competition coaching gave members a chance to refine how they explained the commercial value of their ideas.</dd></div></dl></div>
 <div class="gallery"><div class="gallery-row" style="--cols:1.5fr 1.33333fr"><figure class="shot">
 <button class="shot-btn" type="button" data-full="images/members-0.webp" data-w="1280" data-h="853" aria-label="Enlarge The founding meeting"><img src="images/members-0-960.webp" srcset="images/members-0-960.webp 960w, images/members-0.webp 1280w" sizes="(max-width: 720px) 100vw, 50vw" width="1280" height="853" alt="Members gathered to establish the local branch." loading="lazy" decoding="async"></button>
 <figcaption><b>The founding meeting</b><span>I hosted the founding meeting at which members established the local branch.</span></figcaption>
@@ -611,10 +616,11 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
 <h1>Graduate recruitment campaigns</h1>
 <p class="page-meta">Campus channel lead · Graduate recruitment</p>
 
+
 </header>
 <div class="story"><h2 class="label">Context</h2>
 <p class="lead">Our campus channel helped graduates find employers online and meet them at university recruitment fairs.</p>
-<dl class="facts"><div><dt>My role</dt><dd>As campus channel lead, I led campaign planning, wrote and published content, and worked with the technical team to test website and mobile features.</dd></div><div><dt>Who was involved</dt><dd>University careers teams, graduates, employers, public-sector partners and media outlets.</dd></div><div><dt>What we did</dt><dd>We combined around 40 fairs a year across 16 cities with web features, mobile content and student groups. We tracked registrations, applications and recruitment outcomes to inform later campaigns.</dd></div><div><dt>Outcome</dt><dd>The campus calendar helped graduates choose a fair. The Bengbu campaign connected employer listings and online vacancies with practical information for attending in person.</dd></div></dl></div>
+<dl class="facts"><div><dt>My role</dt><dd>As campus channel lead, I led campaign planning, wrote and published content, and worked with the technical team to test website and mobile features.</dd></div><div><dt>Who was involved</dt><dd>University careers teams, graduates, employers, public-sector partners and media outlets.</dd></div><div><dt>What we did</dt><dd>We combined around 40 fairs a year across 16 cities, reaching more than 200,000 graduates, with web features, mobile content and student groups. We tracked registrations, applications and recruitment outcomes to inform later campaigns.</dd></div><div><dt>Outcome</dt><dd>The campus calendar helped graduates choose a fair. The Bengbu campaign connected employer listings and online vacancies with practical information for attending in person.</dd></div></dl></div>
 <h2 class="media-title">Two original campaign websites</h2>
 <p class="media-note">Select any page to examine the complete design. Each pair follows the original reading order.</p>
 <div class="gallery gallery-archive"><figure class="shot">
@@ -646,9 +652,10 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
 <p class="eyebrow">Project 04 / 06</p>
 <h1>Executive training in Germany and Japan</h1>
 <p class="page-meta">Shengjie Talent Group · Executive education and business missions</p>
+
 <p class="lead">Government-funded overseas training for entrepreneurs and senior business leaders.</p>
 </header>
-<div class="story"><h2 class="label">Context</h2><p class="lead">Chinese business owners wanted to compare operating practices with their overseas peers and meet potential partners for technology development and trade. Our government clients asked Shengjie to develop programmes in Germany and Japan, where we had no established partner network.</p><dl class="facts"><div><dt>My role</dt><dd>I organised and coordinated both programmes. I assessed what each organisation could offer, agreed its role and matched business owners with people who could discuss their commercial and technical priorities.</dd></div><div><dt>Who was involved</dt><dd>Government clients, business owners, manufacturers, universities, research institutes, innovation hubs, chambers of commerce and industry associations.</dd></div><div><dt>What we did</dt><dd>Introductions from government clients helped establish trust. I worked with local partners to combine sessions led by experienced practitioners with factory visits and direct discussions about potential collaboration.</dd></div><div><dt>Outcome</dt><dd>Business owners made contacts for trade and technical discussions. Comparing approaches across markets helped them consider which changes to production and management would suit their own companies and how leadership shapes workplace culture.</dd></div></dl></div><div class="tabs" role="tablist" aria-label="Explore the programmes by country">
+<div class="story"><h2 class="label">Context</h2><p class="lead">Chinese business owners wanted to compare operating practices with their overseas peers and meet potential partners for technology development and trade. Our government clients asked Shengjie to develop programmes in Germany and Japan, where we had no established partner network.</p><dl class="facts"><div><dt>My role</dt><dd>I built the network from scratch and led both projects from proposal to delivery. I assessed what each organisation could offer, agreed its role and matched business owners with people who could discuss their commercial and technical priorities.</dd></div><div><dt>Who was involved</dt><dd>Government clients, business owners, manufacturers, universities, research institutes, innovation hubs, chambers of commerce and industry associations.</dd></div><div><dt>What we did</dt><dd>Introductions from government clients helped establish trust. I also drew on personal contacts and sent targeted cold emails to universities and trade associations. I worked with local partners to combine sessions led by experienced practitioners with factory visits and direct discussions about potential collaboration.</dd></div><div><dt>Outcome</dt><dd>Shengjie delivered its first projects in Germany and Japan and gained partners for future bids. Business owners made contacts for trade and technical discussions. Comparing approaches across markets helped them consider which changes to production and management would suit their own companies and how leadership shapes workplace culture.</dd></div></dl></div><div class="tabs" role="tablist" aria-label="Explore the programmes by country">
 <span class="tabs-legend" aria-hidden="true">Explore the programmes by country</span>
 <div class="tabs-list"><button type="button" role="tab" class="tab" id="tab-germany" aria-controls="part-germany" aria-selected="true" tabindex="0"><strong>Germany</strong><span>Industry 4.0 and trade</span></button><button type="button" role="tab" class="tab" id="tab-japan" aria-controls="part-japan" aria-selected="false" tabindex="-1"><strong>Japan</strong><span>Lean production and management</span></button></div></div><section class="tabpanel" role="tabpanel" id="part-germany" aria-labelledby="tab-germany">
 <h2 class="section-title">Germany · Industry 4.0 and commercial partnerships</h2>
@@ -711,22 +718,23 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
 <p class="eyebrow">Project 05 / 06</p>
 <h1>A Silicon Valley programme for an automotive company</h1>
 <p class="page-meta">Independent consultant · United States</p>
+<ul class="key-facts"><li>Fortune Global 500 client</li><li>Six visits arranged</li><li>Alumni from Stanford, Oxford and Columbia</li></ul>
 
 </header>
 <div class="story"><h2 class="label">Context</h2>
 <p class="lead">A Chinese automotive company in the Fortune Global 500 planned to attend CES as it explored the North American market. Its team was looking for new approaches to technical challenges in intelligent mobility.</p>
-<dl class="facts"><div><dt>My role</dt><dd>I saw an opportunity to extend the visit beyond CES. Through discussions with the client, I uncovered a need for local partners and pitched a tailored programme. I approached potential hosts and built a network of contacts in Silicon Valley. As the sole consultant, I signed the contract, led delivery and secured client sign-off.</dd></div><div><dt>Who was involved</dt><dd>The client delegation, technology companies, investors, incubators and Stanford Graduate School of Business alumni.</dd></div><div><dt>What we did</dt><dd>Over six months, I assessed more than ten potential hosts and arranged six visits to technology companies and incubators. I also organised a roundtable with several stakeholders, including Stanford Graduate School of Business alumni.</dd></div><div><dt>Outcome</dt><dd>The delegation met six selected hosts and could explore specific areas of potential collaboration in person.</dd></div></dl></div>
+<dl class="facts"><div><dt>My role</dt><dd>I saw an opportunity to extend the visit beyond CES. Through discussions with the client, I uncovered a need for local partners and pitched a tailored programme. I approached potential hosts and built a network of contacts in Silicon Valley. As the sole consultant, I signed the contract, led delivery, submitted the final report and secured client sign-off.</dd></div><div><dt>Who was involved</dt><dd>The client delegation, technology companies, investment bankers, incubators including Plug and Play, international MBA alumni, a former OpenAI researcher and Wall Street investors.</dd></div><div><dt>What we did</dt><dd>Over six months, I assessed more than ten potential hosts and arranged six visits to technology companies and incubators. I also convened a roundtable on commercial partnerships with distinguished MBA alumni from Stanford, Oxford and Columbia, a former OpenAI researcher and Wall Street investors.</dd></div><div><dt>Outcome</dt><dd>The delegation met six selected hosts and explored possible areas of collaboration in person.</dd></div></dl></div>
 <div class="gallery"><div class="gallery-row" style="--cols:1.33333fr 1.33333fr"><figure class="shot">
 <button class="shot-btn" type="button" data-full="images/valley-0.webp" data-w="1280" data-h="960" aria-label="Enlarge Roundtable discussion"><img src="images/valley-0-960.webp" srcset="images/valley-0-960.webp 960w, images/valley-0.webp 1280w" sizes="(max-width: 720px) 100vw, 50vw" width="1280" height="960" alt="The delegation and guests seated in a circle for the roundtable discussion." loading="lazy" decoding="async"></button>
-<figcaption><b>Roundtable discussion</b><span>The delegation took part in a roundtable discussion with MBA alumni and industry guests.</span></figcaption>
+<figcaption><b>Roundtable discussion</b><span>The delegation explored potential partnerships with a former OpenAI researcher, Wall Street investors and MBA alumni.</span></figcaption>
 </figure>
 <figure class="shot">
 <button class="shot-btn" type="button" data-full="images/valley-3.webp" data-w="1280" data-h="960" aria-label="Enlarge Business school networks"><img src="images/valley-3-960.webp" srcset="images/valley-3-960.webp 960w, images/valley-3.webp 1280w" sizes="(max-width: 720px) 100vw, 50vw" width="1280" height="960" alt="An MBA network display encountered during the visit." loading="lazy" decoding="async"></button>
-<figcaption><b>Business school networks</b><span>An MBA network display seen during the visit.</span></figcaption>
+<figcaption><b>Global MBA Network</b><span>I drew on my global MBA network to bring Stanford, Oxford and Columbia alumni into the discussion on business partnerships.</span></figcaption>
 </figure></div>
 <div class="gallery-row" style="--cols:1.33333fr 0.75fr"><figure class="shot">
-<button class="shot-btn" type="button" data-full="images/valley-apple.webp" data-w="1300" data-h="975" aria-label="Enlarge Apple’s energy system in miniature"><img src="images/valley-apple-960.webp" srcset="images/valley-apple-960.webp 960w, images/valley-apple.webp 1300w" sizes="(max-width: 720px) 100vw, 50vw" width="1300" height="975" alt="Delegates gathered around the scale model at Apple." loading="lazy" decoding="async"></button>
-<figcaption><b>Apple’s energy system in miniature</b><span>The delegation saw a scale model of Apple’s energy system during the programme.</span></figcaption>
+<button class="shot-btn" type="button" data-full="images/valley-apple.webp" data-w="1300" data-h="975" aria-label="Enlarge Visit to Apple"><img src="images/valley-apple-960.webp" srcset="images/valley-apple-960.webp 960w, images/valley-apple.webp 1300w" sizes="(max-width: 720px) 100vw, 50vw" width="1300" height="975" alt="Delegates gathered around the scale model at Apple." loading="lazy" decoding="async"></button>
+<figcaption><b>Visit to Apple</b><span>The programme included a stop at Apple.</span></figcaption>
 </figure>
 <figure class="shot">
 <button class="shot-btn" type="button" data-full="images/valley-nvidia.webp" data-w="900" data-h="1200" aria-label="Enlarge Visiting NVIDIA"><img src="images/valley-nvidia.webp" width="900" height="1200" alt="Yuan Xu at NVIDIA’s campus during the visit." loading="lazy" decoding="async"></button>
@@ -762,10 +770,11 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
 <h1>City-wide entrepreneurship competition</h1>
 <p class="page-meta">Shengjie Talent Group · Programme lead · Four consecutive editions</p>
 
+
 </header>
 <div class="story"><h2 class="label">Context</h2>
 <p class="lead">The local government commissioned an annual city-wide competition to identify promising ventures. University teams and entrants from the wider community competed in separate tracks, with projects grouped by industry. Shengjie was responsible for organising and delivering the competition.</p>
-<dl class="facts"><div><dt>My role</dt><dd>I led four consecutive editions and managed a delivery team of 12–15. I coordinated partners, recruited expert judges and reported progress at key milestones.</dd></div><div><dt>Who was involved</dt><dd>Eight government bodies, university hosts, teams from institutions across the city, judges, mentors and incubators.</dd></div><div><dt>What we did</dt><dd>I sought entries from universities and the wider community across five categories — smart equipment manufacturing, next-generation IT, biomedicine, energy efficiency and environmental protection, and general commerce and trade. I coordinated campus heats, convened expert panels to shortlist projects and organised the final pitch events.</dd></div><div><dt>Outcome</dt><dd>The local government could compare early-stage ventures by industry and identify promising teams from both tracks. Founders received expert feedback and met mentors and incubators who could support their next steps.</dd></div></dl></div>
+<dl class="facts"><div><dt>My role</dt><dd>I led the bid and delivery team for four consecutive editions, managing 12–15 colleagues. As the main point of contact, I coordinated the government organisers, university hosts, judges and participating teams from recruitment through to the final.</dd></div><div><dt>Who was involved</dt><dd>Eight government bodies, five universities, entrepreneurs, industry experts, mentors, incubators and media partners.</dd></div><div><dt>What we did</dt><dd>I sought entries from universities and the wider community across five categories — smart equipment manufacturing, next-generation IT, biomedicine, energy efficiency and environmental protection, and general commerce and trade. I coordinated campus heats, convened expert panels to shortlist projects and organised the final pitch events.</dd></div><div><dt>Outcome</dt><dd>Around 200 projects entered each year. The local government could compare early-stage ventures by industry and identify promising teams from both tracks. Founders received expert feedback and met mentors and incubators who could support their next steps.</dd></div></dl></div>
 <h2 class="media-title">Roadshows and assessment panels</h2>
 <p class="media-note">Photographs from assessment sessions and university roadshows.</p>
 <div class="gallery"><div class="gallery-row" style="--cols:1.5fr 1.33333fr 1.33333fr"><figure class="shot">
@@ -794,8 +803,8 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus,section[tabindex="-1"]:focus{out
 <p class="lead">My work spans university partnerships, employer engagement and cross-border programme delivery.</p></div>
 <img class="career-photo" src="images/graduation.webp" width="600" height="799" alt="Yuan Xu in graduation robes beside the University of Southampton sign" loading="lazy" decoding="async">
 </header>
-<dl class="timeline"><div class="timeline-item"><dt>2024–2025 · Independent Consultant</dt><dd>Working independently, I designed and delivered a North American engagement programme for a Fortune Global 500 company from China.</dd></div><div class="timeline-item"><dt>2019–2024 · Marketing Director to Deputy General Manager, Shengjie Talent Group</dt><dd>At Shengjie Talent Group, I coordinated joint projects and maintained relationships with government bodies, universities, businesses, civil society organisations and overseas institutions. I oversaw government-commissioned services, policy advice for businesses, executive training and overseas market development.</dd></div><div class="timeline-item"><dt>2018–2019 · Market development</dt><dd>At CIIC Anhui, I established the market development department, wrote its operating procedures and led the team in expanding HR services, including training and outsourcing.</dd></div><div class="timeline-item"><dt>2014–2018 · Campus channel lead</dt><dd>I managed university recruitment campaigns, digital content and employer engagement at Anhui Wangcai.</dd></div></dl>
-<div class="info-blocks"><section class="info-block"><h2 class="info-title">Education</h2><p>MSc Management and Artificial Intelligence, University of Southampton.<br>MBA, Dominican University of California.</p></section><section class="info-block"><h2 class="info-title">Relationship management</h2><p>I used CRM records to track contacts, briefed stakeholders at project milestones and arranged introductions through established professional relationships.</p></section><section class="info-block"><h2 class="info-title">Volunteering</h2><p>For more than ten years, I volunteered outside work to support autistic children and people with intellectual disabilities in China. The local government recognised my service with a community award.</p></section></div>
+<dl class="timeline"><div class="timeline-item"><dt>2024–2025 · Independent Consultant</dt><dd>Working independently, I designed and delivered a North American engagement programme for a Fortune Global 500 company from China.</dd></div><div class="timeline-item"><dt>2019–2024 · Marketing Director to Deputy General Manager, Shengjie Talent Group</dt><dd>At Shengjie Talent Group, I coordinated joint projects and maintained relationships with government bodies, universities, businesses, civil society organisations and overseas institutions. I oversaw government-commissioned services, policy advice for businesses, executive training and overseas market development.</dd></div><div class="timeline-item"><dt>2018–2019 · Market Development Manager, CIIC Anhui</dt><dd>At CIIC Anhui, I established the market development department, wrote its operating procedures and led the team in expanding HR services, including training and outsourcing.</dd></div><div class="timeline-item"><dt>2014–2018 · Assistant Manager, Campus Recruitment, Anhui Wangcai Information Technology</dt><dd>I managed university recruitment campaigns, digital content and employer engagement at Anhui Wangcai.</dd></div></dl>
+<div class="info-blocks"><section class="info-block"><h2 class="info-title">Education</h2><p>MSc Management and Artificial Intelligence, University of Southampton.<br>MBA, Dominican University of California.<br>Beta Gamma Sigma honour society member.</p></section><section class="info-block"><h2 class="info-title">Relationship management</h2><p>I used CRM records to track contacts, briefed stakeholders at project milestones and arranged introductions through established professional relationships.</p></section><section class="info-block"><h2 class="info-title">Volunteering</h2><p>For 12 consecutive years, I volunteered outside work to support autistic children and people with intellectual disabilities in China. My service was recognised with a local community award.</p></section></div>
 <section class="ai-block" id="management-ai-section" tabindex="-1" aria-labelledby="ai-h">
 <h2 id="ai-h" class="section-title">Management and AI</h2>
 <p class="body-text">During my MSc, I explored how AI could help people interpret monitoring alerts. Both prototypes use illustrative data and simulated scenarios.</p>
