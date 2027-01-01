@@ -655,7 +655,7 @@ html[data-view="home"] .menu-btn{background:transparent;color:#fff;border-color:
   .lbl-b .map-label{transform:none;left:-4px}
   .lbl-r .map-label{left:auto;right:-6px;top:10px}
   .map-china-btn{position:absolute;left:0;top:0;width:0;height:0;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
-  .map-china .map-label{right:2px;top:9px}
+  .map-china .map-label{right:16px;top:9px}
   .map-china-btn:focus-visible{outline:none}
   .map-china-btn:focus-visible .map-hit{outline:2px solid var(--gold)}
   .china-menu{position:absolute;right:-40px;top:30px;z-index:4;width:250px;background:#fff;border-radius:12px;box-shadow:0 12px 32px rgba(8,20,28,.3);padding:6px}
@@ -664,6 +664,7 @@ html[data-view="home"] .menu-btn{background:transparent;color:#fff;border-color:
   .china-menu a:hover,.china-menu a:focus-visible{background:#F3EFE7;outline:none}
   .h3-stats{grid-template-columns:1fr 1fr;row-gap:4px;margin-top:var(--s-3);padding:8px 0 10px}
   .h3-stat-n{font-size:20px}
+  .h3-stats li{white-space:normal;line-height:1.35}
   .h3-projects{padding-top:var(--s-3)}
   .h3-mosaic{grid-template-columns:1fr;grid-template-rows:none;height:auto}
   .h3-mosaic .m-item{grid-column:1;grid-row:auto}
@@ -671,7 +672,8 @@ html[data-view="home"] .menu-btn{background:transparent;color:#fff;border-color:
   .m-valley .m-link{aspect-ratio:4/3;height:auto}
   .small .m-link{flex-direction:row;height:112px}
   .small .m-photo{flex:0 0 42%}
-  .m-body{justify-content:center}
+  .m-body{justify-content:center;flex:1 1 auto;min-width:0}
+  .small .m-title{padding-right:26px}
   .m-grad .m-link{min-height:140px}
   .m-arrow{opacity:1;transform:none}
   .story-row,.story-row.is-flip{grid-template-columns:1fr;row-gap:var(--s-4)}
