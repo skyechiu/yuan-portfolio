@@ -458,12 +458,12 @@ html[data-view="home"] .menu-btn{background:transparent;color:#fff;border-color:
 /* ---------- hero ---------- */
 .h3-hero{background:var(--ink-deep);color:#fff;padding-top:var(--s-2);overflow-x:clip}
 .h3-grid{display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);grid-template-rows:auto auto auto auto;column-gap:var(--s-6)}
-.h3-id{grid-column:1;grid-row:1;display:flex;align-items:center;gap:var(--s-3)}
-.h3-portrait{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:center 18%;flex:none}
-.h3-eyebrow{font-size:var(--f-14);line-height:1.4;color:rgba(255,255,255,.82)}
-.h3-title{grid-column:1;grid-row:2;margin-top:var(--s-3);font-family:var(--serif);font-weight:600;font-size:52px;line-height:1.08;letter-spacing:-.015em;color:#fff;text-wrap:balance}
-.h3-intro{grid-column:1;grid-row:3;margin-top:10px;font-size:var(--f-16);line-height:1.55;color:rgba(255,255,255,.82);max-width:50ch}
-.h3-actions{grid-column:1;grid-row:4;display:flex;flex-wrap:wrap;gap:var(--s-3);margin-top:14px}
+.h3-id{grid-column:1;grid-row:1;display:flex;align-items:center;gap:16px}
+.h3-portrait{box-sizing:border-box;width:80px;height:96px;border-radius:10px;border:1px solid rgba(255,255,255,.15);object-fit:cover;flex:none}
+.h3-eyebrow{font-size:16px;font-weight:500;line-height:1.4;color:rgba(255,255,255,.94)}
+.h3-title{grid-column:1;grid-row:2;margin-top:8px;font-family:var(--serif);font-weight:600;font-size:52px;line-height:1.08;letter-spacing:-.015em;color:#fff;text-wrap:balance}
+.h3-intro{grid-column:1;grid-row:3;margin-top:8px;font-size:var(--f-16);line-height:1.55;color:rgba(255,255,255,.82);max-width:50ch}
+.h3-actions{grid-column:1;grid-row:4;display:flex;flex-wrap:wrap;gap:var(--s-3);margin-top:12px}
 .h3-btn-primary{background:var(--warm);color:var(--ink-deep);border-color:var(--warm)}
 .h3-btn-primary:hover{background:#fff;border-color:#fff}
 .h3-btn-secondary{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
@@ -471,7 +471,7 @@ html[data-view="home"] .menu-btn{background:transparent;color:#fff;border-color:
 .h3-btn-primary:focus-visible,.h3-btn-secondary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 
 /* stats: four equal columns on the content grid */
-.h3-stats{list-style:none;margin:14px 0 0;padding:10px 0 12px;display:grid;grid-template-columns:var(--mos-cols);column-gap:var(--mos-gap);border-top:1px solid rgba(255,255,255,.14)}
+.h3-stats{list-style:none;margin:10px 0 0;padding:8px 0 10px;display:grid;grid-template-columns:var(--mos-cols);column-gap:var(--mos-gap);border-top:1px solid rgba(255,255,255,.14)}
 .h3-stats li{font-size:var(--f-14);color:rgba(255,255,255,.8);white-space:nowrap;min-width:0}
 .h3-stat-pre{margin-right:2px}
 .h3-stat-n{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--gold);font-variant-numeric:tabular-nums;margin-right:6px;letter-spacing:-.01em}
@@ -535,8 +535,8 @@ html[data-view="home"] .menu-btn{background:transparent;color:#fff;border-color:
 .h3-photo:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
 .is-photo .h3-stats{margin-top:0}
 /* ---------- mosaic ---------- */
-.h3-projects{padding:14px 0 var(--s-5)}
-.h3-mosaic{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:var(--mos-cols);grid-template-rows:1fr 1fr;gap:var(--mos-gap);height:300px}
+.h3-projects{padding:12px 0 var(--s-5)}
+.h3-mosaic{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:var(--mos-cols);grid-template-rows:1fr 1fr;gap:var(--mos-gap);height:286px}
 .m-alumni{grid-column:1;grid-row:1 / span 2}
 .m-valley{grid-column:2;grid-row:1 / span 2}
 .m-grad{grid-column:3;grid-row:1}
@@ -626,13 +626,15 @@ html img[src*="competition"],html img[src*="campaigns-"][src*="roadshow"]{filter
 .h3-contact .btn-secondary:hover{border-color:#fff;background:rgba(255,255,255,.06)}
 .h3-contact .btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 
+/* medium widths: big cards at least 320px tall */
+@media (min-width:1041px) and (max-width:1300px){.h3-mosaic{height:340px}}
 /* ---------- tablet ---------- */
 @media (max-width:1040px){
   .h3-grid{grid-template-columns:1fr}
   .h3-photo{grid-column:1;grid-row:5;margin:var(--s-5) calc(-1 * var(--page-x)) 0;aspect-ratio:16/9}
   .h3-map{grid-column:1;grid-row:5;margin:var(--s-5) calc(-1 * var(--page-x)) 0}
   :root{--mos-cols:repeat(4,minmax(0,1fr))}
-  .h3-mosaic{grid-template-rows:220px 170px 170px;height:auto}
+  .h3-mosaic{grid-template-rows:320px 170px 170px;height:auto}
   .m-alumni{grid-column:1 / span 2;grid-row:1}
   .m-valley{grid-column:3 / span 2;grid-row:1}
   .m-grad{grid-column:1 / span 2;grid-row:2}
@@ -647,7 +649,7 @@ html img[src*="competition"],html img[src*="campaigns-"][src*="roadshow"]{filter
   .h3-photo::after{display:none}
   .h3-photo-cap{right:var(--page-x)}
   .h3-hero{padding-top:var(--s-3)}
-  .h3-portrait{width:48px;height:48px}
+  .h3-portrait{width:68px;height:82px}
   .h3-title{font-size:34px;margin-top:var(--s-2)}
   .h3-map{grid-row:3;margin:var(--s-2) calc(-1 * var(--page-x)) 0}
   .h3-intro{grid-row:4;margin-top:var(--s-2);font-size:var(--f-14)}
@@ -795,7 +797,7 @@ html.has-band .site-footer{background:var(--warm)}
 <section class="view home3" data-route="" data-title="" hidden>
 <div class="h3-hero">
 <div class="container h3-grid">
-<div class="h3-id"><img class="h3-portrait" src="images/portrait.webp" width="300" height="360" alt="Yuan Xu" fetchpriority="high" decoding="async"><p class="h3-eyebrow">International alumni and member engagement</p></div>
+<div class="h3-id"><img class="h3-portrait" src="images/portrait-card.webp" width="240" height="288" alt="Yuan Xu" fetchpriority="high" decoding="async"><p class="h3-eyebrow">International alumni and member engagement</p></div>
 <h1 class="h3-title">Connecting graduates across borders.</h1>
 <p class="h3-intro">Since 2014, I have brought graduates, universities and employers together in China, the US, Germany and Japan.</p>
 <div class="h3-actions"><a class="btn h3-btn-primary" href="#alumni-engagement">See my alumni work</a><a class="btn h3-btn-secondary" href="#about">Career and education</a></div>
@@ -854,7 +856,7 @@ html.has-band .site-footer{background:var(--warm)}
 <div class="container">
 <h2 id="exp-h" class="h3-section-title">Relevant experience</h2>
 <article class="story-row is-flip">
-<div class="story-media"><img src="images/valley-plugplay-lunch-960.webp" srcset="images/valley-plugplay-lunch-960.webp 960w, images/valley-plugplay-lunch.webp 1300w" sizes="(max-width: 720px) 100vw, 560px" width="1300" height="975" alt="I joined the client delegation for lunch at Plug and Play in Silicon Valley." loading="lazy" decoding="async" style="object-position:50% 20%"><p class="story-cap">The delegation at Plug and Play, Silicon Valley.</p></div>
+<div class="story-media"><img src="images/valley-3-960.webp" srcset="images/valley-3-960.webp 960w, images/valley-3.webp 1280w" sizes="(max-width: 720px) 100vw, 560px" width="1280" height="960" alt="An MBA network display encountered during the visit." loading="lazy" decoding="async"><p class="story-cap">A Global MBA Network display in Silicon Valley.</p></div>
 <div class="story-copy"><h3 class="story-title">Stanford, Oxford and Columbia in one room</h3><p class="story-text">I brought MBA alumni together with Wall Street investors and a former OpenAI researcher to discuss commercial partnerships with a Fortune Global 500 client.</p><a class="story-link" href="#silicon-valley">See the Silicon Valley programme <span aria-hidden="true">→</span></a></div>
 </article>
 <article class="story-row">
