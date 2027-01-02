@@ -583,7 +583,7 @@ html[data-view="home"] .menu-btn{background:transparent;color:#fff;border-color:
 .m-grad .m-fact{margin-top:6px;padding-right:0;text-wrap:balance;color:rgba(255,255,255,.86)}
 
 /* ---------- why (graduation photo) ---------- */
-.h3-why{padding-top:var(--s-5)}
+.h3-why{padding-top:var(--s-7)}
 .h3-why .story-row{margin-top:0}
 .h3-why .why-media{grid-column:1 / span 5}
 .h3-why .story-copy{grid-column:8 / span 5}
@@ -598,32 +598,7 @@ h1,h2,h3,p,figcaption,figcaption span,figcaption b,.m-title,.m-fact,dd,dt,li,.ma
 html img[src*=".webp"]:not(.h3-portrait){filter:saturate(.9)}
 html img[src*="competition"],html img[src*="campaigns-"][src*="roadshow"]{filter:saturate(.8)}
 /* ---------- stories ---------- */
-/* expertise: title left, four ruled rows right */
-.h3-expertise{padding-block:var(--s-5) 0}
-.exp-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:start;padding-top:var(--s-7);border-top:1px solid rgba(15,37,51,.14)}
-.exp-grid>h2{grid-column:1 / span 4}
-.exp-list{grid-column:5 / span 8;margin:0}
-.exp-row,.case-row{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);column-gap:var(--s-5);padding-block:14px;border-top:1px solid rgba(15,37,51,.14)}
-.exp-row:last-child,.case-row:last-child{border-bottom:1px solid rgba(15,37,51,.14)}
-.exp-row dt{font-size:var(--f-16);font-weight:600;color:var(--ink-deep)}
-.exp-row dd,.case-row dd{margin:0;font-size:var(--f-16);line-height:1.55;color:#3F4E58}
-/* case studies: title and photo left, four rows right */
-.h3-stories{padding-block:var(--s-8) var(--s-7)}
-.case{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:start;margin-top:var(--s-7)}
-.case-head{grid-column:1 / span 5}
-.case-title{font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.2;color:var(--ink-deep);text-wrap:balance}
-.case-head img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-top:var(--s-4)}
-.case-body{grid-column:7 / span 6}
-.case-rows{margin:0}
-.case-row dt{font-size:var(--f-13);font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A6422;padding-top:3px}
-.case-row.is-result dd{font-family:var(--serif);font-size:22px;font-weight:600;line-height:1.3;color:var(--ink-deep)}
-.case-body .story-link{margin-top:var(--s-3)}
-.case-sum{padding-top:var(--s-7)}
-.case-sum .case-rows{max-width:760px}
-/* more work: three small cards */
-.h3-more{padding-bottom:var(--s-8)}
-.more-grid{list-style:none;margin:var(--s-5) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--mos-gap)}
-.more-grid .m-item{height:240px}
+.h3-stories{padding-block:var(--s-7) var(--s-8)}
 .h3-section-title{font-family:var(--serif);font-size:32px;font-weight:600;line-height:1.2;color:var(--ink-deep);letter-spacing:-.01em;text-wrap:balance}
 .story-row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:center;margin-top:var(--s-7)}
 .story-media{grid-column:1 / span 6}
@@ -723,12 +698,6 @@ html img[src*="competition"],html img[src*="campaigns-"][src*="roadshow"]{filter
   .story-row .story-media,.story-row .story-copy,.story-row.is-flip .story-media,.story-row.is-flip .story-copy{grid-column:1;grid-row:auto}
   .h3-section-title{font-size:26px}
   .story-title{font-size:22px}
-  .exp-grid,.case{grid-template-columns:1fr;row-gap:var(--s-4)}
-  .exp-grid>h2,.exp-list,.case-head,.case-body{grid-column:1}
-  .exp-row,.case-row{grid-template-columns:1fr;row-gap:4px}
-  .case-row.is-result dd{font-size:20px}
-  .more-grid{grid-template-columns:1fr}
-  .more-grid .m-item{height:auto}
   .h3-contact .contact-email{font-size:var(--f-18)}
 }
 @media (prefers-reduced-motion:reduce){
@@ -810,6 +779,20 @@ html.has-band .site-footer{background:var(--warm)}
 .h3-contact .contact-card{padding:0}
 
 </style>
+<style>
+.x-me,.x-ex,.x-cs,.x-more{--n:#0F2533;--g:#55626C;--l:#DDD8CE}
+.x-me h2,.x-ex h2,.x-cs h2,.x-cs h3,.x-more h2,.x-ex b,.x-res,.x-cards b{font-family:'Source Serif 4',Georgia,serif;font-weight:500;letter-spacing:-.012em;color:var(--n);text-wrap:balance}
+.x-me{padding-top:88px}.x-me-g{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:center}.x-me-ph{height:460px;border-radius:12px;overflow:hidden}.x-me-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.x-me h2{font-size:38px;line-height:1.18}.x-me p{font-size:18px;line-height:1.6;color:var(--g);margin:20px 0 22px;max-width:560px}
+.x-ex{padding-top:112px}.x-two{display:grid;grid-template-columns:4fr 8fr;gap:48px}.x-ex h2,.x-cs h2,.x-more h2{font-size:34px;line-height:1.18}
+.x-ex ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--n)}.x-ex li{display:grid;grid-template-columns:5fr 7fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--l)}.x-ex b{font-size:21px;line-height:1.3}.x-ex li span{font-size:16px;line-height:1.55;color:var(--g);text-wrap:pretty}
+.x-cs{padding-top:112px}.x-cs h2{margin-bottom:32px}.x-case{display:grid;grid-template-columns:5fr 7fr;gap:56px;padding:36px 0 64px;border-top:1px solid var(--n)}.x-ph{height:380px;border-radius:12px;overflow:hidden}.x-ph img,.x-cph img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.92)}
+.x-case h3{font-size:30px;line-height:1.2;margin:0 0 22px}.x-case dl{display:grid;grid-template-columns:96px 1fr;row-gap:14px;margin:0 0 20px}.x-case dt{font-size:14px;color:#6B7780;padding-top:3px}.x-case dd{margin:0;font-size:16px;line-height:1.55;color:#25343E;text-wrap:pretty}.x-case .x-res{font-size:23px;line-height:1.32}
+.x-more{padding:48px 0 104px}.x-more h2{margin-bottom:28px}.x-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.x-cards a{text-decoration:none;color:inherit;display:block}.x-cph{display:block;height:210px;border-radius:12px;overflow:hidden;margin-bottom:16px}.x-cph img{transition:transform .5s cubic-bezier(.2,0,0,1)}.x-cards a:hover img{transform:scale(1.03)}.x-cards b{display:block;font-size:21px;line-height:1.3}.x-cards b+span{font-size:15px;color:var(--g)}
+.x-cards a:first-child img{transform:scale(1.12)}.x-cards a:first-child:hover img{transform:scale(1.15)}
+@media(max-width:860px){.x-me-g,.x-two,.x-case{grid-template-columns:1fr;gap:24px}.x-me{padding-top:64px}.x-me-ph{height:380px}.x-me h2{font-size:29px}.x-ex,.x-cs{padding-top:72px}.x-ex h2,.x-cs h2,.x-more h2{font-size:28px}.x-ex li{grid-template-columns:1fr;gap:4px}.x-ph{height:280px}.x-case{padding:24px 0 48px}.x-case dl{grid-template-columns:1fr;row-gap:2px}.x-case dd{margin-bottom:12px}.x-case .x-res{font-size:21px}.x-case h3{font-size:26px;margin-bottom:16px}.x-cards{grid-template-columns:1fr}.x-more{padding-bottom:72px}}
+@media(prefers-reduced-motion:reduce){.x-cph img{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -877,40 +860,10 @@ html.has-band .site-footer{background:var(--warm)}
 <li class="m-item m-comp small"><a class="m-link" href="#innovation-programme"><span class="m-photo"><img class="m-img" src="images/home-competition-2.webp" width="640" height="480" alt="" loading="lazy" decoding="async"></span><span class="m-body"><span class="m-title">Around 200 entries a year</span><span class="m-fact">Four editions of a city-wide competition</span></span><span class="m-arrow" aria-hidden="true">→</span></a></li></ul>
 </div>
 </section>
-<section class="h3-why" aria-labelledby="why-h">
-<div class="container story-row">
-<div class="story-media why-media"><img src="images/grad-waist.webp" width="560" height="640" alt="Yuan Xu in graduation robes beside the University of Southampton sign." loading="lazy" decoding="async"></div>
-<div class="story-copy"><p class="h3-kicker">Why alumni engagement</p><h2 id="why-h" class="story-title why-title">An international graduate myself.</h2><p class="story-text">I hold an MSc from the University of Southampton and an MBA from Dominican University of California. In 2024, I co-hosted Dominican’s alumni gala in Shanghai.</p><a class="story-link" href="#about">See my career and education <span aria-hidden="true">→</span></a></div>
-</div>
-</section>
-<section class="h3-expertise" aria-labelledby="expertise-h">
-<div class="container exp-grid"><h2 id="expertise-h" class="h3-section-title">Expertise</h2><dl class="exp-list"><div class="exp-row"><dt>Alumni events</dt><dd>Co-hosting, speakers and sponsor coordination</dd></div><div class="exp-row"><dt>Member recruitment</dt><dd>Building a membership from the founding meeting onwards</dd></div><div class="exp-row"><dt>Member feedback</dt><dd>Surveys and regular conversations that shape the programme</dd></div><div class="exp-row"><dt>International partnerships</dt><dd>Universities, employers and trade bodies in four countries</dd></div></dl></div>
-</section>
-<section class="h3-stories" aria-labelledby="exp-h">
-<div class="container">
-<h2 id="exp-h" class="h3-section-title">Case studies</h2>
-<article class="case">
-<div class="case-head"><h3 class="case-title">An alumni gala in Shanghai</h3><img src="images/alumni-0-960.webp" srcset="images/alumni-0-960.webp 960w, images/alumni-0.webp 1280w" sizes="(max-width: 720px) 100vw, 440px" width="1280" height="853" alt="Yuan co-hosting the Dominican University of California alumni gala in Shanghai, 2024." loading="lazy" decoding="async"></div>
-<div class="case-body"><dl class="case-rows"><div class="case-row"><dt>Organisation</dt><dd>Dominican University of California</dd></div><div class="case-row"><dt>Challenge</dt><dd>The business school wanted to bring its alumni in China together.</dd></div><div class="case-row"><dt>Approach</dt><dd>I suggested themes, encouraged fellow alumni to attend and helped coordinate speakers and sponsors.</dd></div><div class="case-row is-result"><dt>Result</dt><dd>I co-hosted the 2024 gala, with alumni speakers, a roundtable and a closing dinner.</dd></div></dl><a class="story-link" href="#alumni-engagement">Read the case study <span aria-hidden="true">→</span></a></div>
-</article>
-<article class="case">
-<div class="case-head"><h3 class="case-title">A member network from day one</h3><img src="images/members-0-960.webp" srcset="images/members-0-960.webp 960w, images/members-0.webp 1280w" sizes="(max-width: 720px) 100vw, 440px" width="1280" height="853" alt="The full hall at the founding meeting of the member network." loading="lazy" decoding="async"></div>
-<div class="case-body"><dl class="case-rows"><div class="case-row"><dt>Organisation</dt><dd>Western Returned Scholars Association, Hefei branch</dd></div><div class="case-row"><dt>Challenge</dt><dd>A new branch had to build its membership from the start.</dd></div><div class="case-row"><dt>Approach</dt><dd>I hosted the founding meeting, recruited members and used their feedback to plan events.</dd></div><div class="case-row is-result"><dt>Result</dt><dd>A programme of company visits, policy briefings, forums and research exchanges.</dd></div></dl><a class="story-link" href="#member-engagement">Read the case study <span aria-hidden="true">→</span></a></div>
-</article>
-<article class="case">
-<div class="case-head"><h3 class="case-title">Stanford, Oxford and Columbia in one room</h3><img src="images/valley-3-960.webp" srcset="images/valley-3-960.webp 960w, images/valley-3.webp 1280w" sizes="(max-width: 720px) 100vw, 440px" width="1280" height="960" alt="An MBA network display encountered during the visit." loading="lazy" decoding="async"></div>
-<div class="case-body"><dl class="case-rows"><div class="case-row"><dt>Client</dt><dd>Fortune Global 500 automotive company</dd></div><div class="case-row"><dt>Challenge</dt><dd>The client wanted new partners and ideas in North America.</dd></div><div class="case-row"><dt>Approach</dt><dd>I drew on my MBA network to bring in alumni, investors and a former OpenAI researcher.</dd></div><div class="case-row is-result"><dt>Result</dt><dd>A roundtable on commercial partnerships, alongside six host visits in Silicon Valley.</dd></div></dl><a class="story-link" href="#silicon-valley">Read the case study <span aria-hidden="true">→</span></a></div>
-</article>
-</div>
-</section>
-<section class="h3-more" aria-labelledby="more-h">
-<div class="container">
-<h2 id="more-h" class="h3-section-title">More work</h2>
-<ul class="more-grid"><li class="m-item small"><a class="m-link" href="#graduate-employability"><span class="m-photo"><img class="m-img" src="images/campaigns-cover-960.webp" width="960" height="600" alt="" loading="lazy" decoding="async"></span><span class="m-body"><span class="m-title">Graduate recruitment campaigns</span><span class="m-fact">Graduates reached across 16 cities</span></span><span class="m-arrow" aria-hidden="true">→</span></a></li>
-<li class="m-item small"><a class="m-link" href="#executive-training"><span class="m-photo"><img class="m-img" src="images/home-germany-1.webp" width="640" height="480" alt="" loading="lazy" decoding="async"></span><span class="m-body"><span class="m-title">New partners in Germany and Japan</span><span class="m-fact">A partner network built from scratch</span></span><span class="m-arrow" aria-hidden="true">→</span></a></li>
-<li class="m-item small"><a class="m-link" href="#innovation-programme"><span class="m-photo"><img class="m-img" src="images/home-competition-2.webp" width="640" height="480" alt="" loading="lazy" decoding="async"></span><span class="m-body"><span class="m-title">Around 200 entries a year</span><span class="m-fact">Four editions of a city-wide competition</span></span><span class="m-arrow" aria-hidden="true">→</span></a></li></ul>
-</div>
-</section>
+<section class="x-me" aria-labelledby="why-h"><div class="container x-me-g"><div class="x-me-ph"><img src="images/graduation.webp" width="600" height="799" alt="Yuan Xu in graduation robes beside the University of Southampton sign." loading="lazy" decoding="async"></div><div><h2 id="why-h">I know alumni engagement from the graduate’s side.</h2><p>I studied for an MSc at the University of Southampton and an MBA at Dominican University of California. In 2024, Dominican invited me to co-host its alumni gala in Shanghai.</p><a class="story-link" href="#about">See my career and education <span aria-hidden="true">→</span></a></div></div></section>
+<section class="x-ex" aria-labelledby="ex-h"><div class="container x-two"><h2 id="ex-h">What I bring to alumni relations</h2><ul><li><b>International networks</b><span>Building a member network from its founding meeting, and drawing on my own MBA alumni contacts</span></li><li><b>Alumni events</b><span>Co-hosting, speakers and sponsors, backed by more than 100 briefings, training sessions and events</span></li><li><b>Volunteers and supporters</b><span>Encouraging fellow alumni to take part. I also volunteered in my community for 12 years</span></li><li><b>Insight and records</b><span>Member surveys, regular conversations and CRM records</span></li><li><b>Links with China</b><span>Ten years working with universities, graduates and employers in China</span></li></ul></div></section>
+<section class="x-cs" aria-labelledby="exp-h"><div class="container"><h2 id="exp-h">Case studies</h2><article class="x-case"><div class="x-ph"><img src="images/alumni-2.webp" alt="Yuan Xu at Dominican University of California’s 2024 graduation ceremony." style="object-position:50% 12%" loading="lazy" decoding="async"></div><div><h3>An alumni gala in Shanghai</h3><dl><dt>For</dt><dd>Dominican University of California</dd><dt>Challenge</dt><dd>The business school was bringing its alumni together in China and invited me to represent the MBA cohort.</dd><dt>Approach</dt><dd>I suggested themes, encouraged fellow alumni to attend and helped coordinate speakers and sponsors.</dd><dt>Result</dt><dd class="x-res">An evening of alumni speakers, a roundtable and a closing dinner, which I co-hosted on stage.</dd></dl><a class="story-link" href="#alumni-engagement">Read about the gala <span aria-hidden="true">→</span></a></div></article><article class="x-case"><div class="x-ph"><img src="images/members-0.webp" alt="The full hall at the founding meeting of the member network." style="object-position:50% 50%" loading="lazy" decoding="async"></div><div><h3>A member network from day one</h3><dl><dt>For</dt><dd>Western Returned Scholars Association, a network for people who studied or worked abroad</dd><dt>Challenge</dt><dd>The Hefei branch was newly founded and needed members and a programme.</dd><dt>Approach</dt><dd>I hosted the founding meeting, recruited members and used their feedback to plan events.</dd><dt>Result</dt><dd class="x-res">A programme of company visits, policy briefings, forums and research exchanges.</dd></dl><a class="story-link" href="#member-engagement">Read about the network <span aria-hidden="true">→</span></a></div></article><article class="x-case"><div class="x-ph"><img src="images/valley-3.webp" alt="A Global MBA Network display in Silicon Valley." style="object-position:40% 40%" loading="lazy" decoding="async"></div><div><h3>Stanford, Oxford and Columbia in one room</h3><dl><dt>For</dt><dd>A Fortune Global 500 automotive company</dd><dt>Challenge</dt><dd>The company was exploring the North American market and new approaches to intelligent mobility.</dd><dt>Approach</dt><dd>I drew on my global MBA network to bring in alumni, Wall Street investors and a former OpenAI researcher.</dd><dt>Result</dt><dd class="x-res">A roundtable on commercial partnerships, alongside six host visits in Silicon Valley.</dd></dl><a class="story-link" href="#silicon-valley">Read about the programme <span aria-hidden="true">→</span></a></div></article></div></section>
+<section class="x-more" aria-labelledby="more-h"><div class="container"><h2 id="more-h">More work</h2><div class="x-cards"><a href="#graduate-employability"><span class="x-cph"><img src="images/campaigns-2.webp" alt="" style="object-position:50% 4%" loading="lazy" decoding="async"></span><b>Graduate recruitment</b><span>Around 40 campus fairs a year, across 16 cities</span></a><a href="#executive-training"><span class="x-cph"><img src="images/germany-1-960.webp" alt="" style="object-position:70% 50%" loading="lazy" decoding="async"></span><b>Executive training</b><span>Universities and industry in Germany and Japan</span></a><a href="#innovation-programme"><span class="x-cph"><img src="images/competition-1-960.webp" alt="" style="object-position:50% 50%" loading="lazy" decoding="async"></span><b>Entrepreneurship competition</b><span>Four editions with eight government bodies</span></a></div></div></section>
 <section class="h3-contact" aria-label="Contact">
 <div class="container h3-contact-grid"><div><h2 class="h3-contact-title">Get in touch</h2><p class="h3-contact-text">I would welcome a conversation about international alumni engagement.</p></div><div class="contact-card">
 
@@ -935,7 +888,6 @@ html.has-band .site-footer{background:var(--warm)}
 <figcaption><b>Sharing the stage</b><span>I co-hosted the programme with the other presenters.</span></figcaption>
 </figure>
 </div></div>
-<section class="case-sum" aria-label="Case summary"><div class="container"><dl class="case-rows"><div class="case-row"><dt>Organisation</dt><dd>Dominican University of California</dd></div><div class="case-row"><dt>Challenge</dt><dd>The business school wanted to bring its alumni in China together.</dd></div><div class="case-row"><dt>Approach</dt><dd>I suggested themes, encouraged fellow alumni to attend and helped coordinate speakers and sponsors.</dd></div><div class="case-row is-result"><dt>Result</dt><dd>I co-hosted the 2024 gala, with alumni speakers, a roundtable and a closing dinner.</dd></div></dl></div></section>
 <div class="container page">
 <header class="page-head alum-head">
 <div class="alum-head-copy">
@@ -971,7 +923,6 @@ html.has-band .site-footer{background:var(--warm)}
 <h1>Building a professional membership network</h1>
 <p class="page-meta">Western Returned Scholars Association · Hefei · Founding Deputy Secretary-General</p>
 </div></div></div>
-<section class="case-sum" aria-label="Case summary"><div class="container"><dl class="case-rows"><div class="case-row"><dt>Organisation</dt><dd>Western Returned Scholars Association, Hefei branch</dd></div><div class="case-row"><dt>Challenge</dt><dd>A new branch had to build its membership from the start.</dd></div><div class="case-row"><dt>Approach</dt><dd>I hosted the founding meeting, recruited members and used their feedback to plan events.</dd></div><div class="case-row is-result"><dt>Result</dt><dd>A programme of company visits, policy briefings, forums and research exchanges.</dd></div></dl></div></section>
 <div class="container page">
 <div class="story"><h2 class="label">Context</h2>
 <p class="lead">The Western Returned Scholars Association’s branch in Hefei’s Economic and Technological Development Zone welcomes people who studied or worked abroad. Members include professionals and entrepreneurs across industries in China, as well as a smaller group of recent graduates returning from overseas. The branch offers an inclusive community where members can share contacts and help each other develop their careers and businesses.</p>
@@ -1128,7 +1079,6 @@ html.has-band .site-footer{background:var(--warm)}
 <button class="shot-btn" type="button" data-full="images/valley-2.webp" data-w="862" data-h="1150" aria-label="Enlarge photograph: Visit to Google"><img src="images/band-google.webp" width="800" height="500" alt="Google’s Silicon Valley campus, where the delegation met senior technical staff." fetchpriority="high" decoding="async"></button>
 <figcaption><b>Visit to Google</b><span>The delegation met senior technical staff at Google’s Silicon Valley campus.</span></figcaption>
 </figure></div></div>
-<section class="case-sum" aria-label="Case summary"><div class="container"><dl class="case-rows"><div class="case-row"><dt>Client</dt><dd>Fortune Global 500 automotive company</dd></div><div class="case-row"><dt>Challenge</dt><dd>The client wanted new partners and ideas in North America.</dd></div><div class="case-row"><dt>Approach</dt><dd>I drew on my MBA network to bring in alumni, investors and a former OpenAI researcher.</dd></div><div class="case-row is-result"><dt>Result</dt><dd>A roundtable on commercial partnerships, alongside six host visits in Silicon Valley.</dd></div></dl></div></section>
 <div class="container page">
 <header class="page-head">
 <ul class="key-facts"><li>Fortune Global 500 client</li><li>Six visits arranged</li><li>Alumni from Stanford, Oxford and Columbia</li></ul>
